@@ -65,7 +65,7 @@ class InvoiceGeneratorApp(QMainWindow):
  
         help_menu = QMenu("Help", self)
         menu_bar.addMenu(help_menu)
-
+        
         help_menu.addAction(QAction("About", self, triggered=self.show_about))
         help_menu.addAction(QAction("User Guide", self, triggered=self.show_help))
 
